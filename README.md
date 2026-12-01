@@ -1,6 +1,6 @@
 ## Project Information
 - **Creation date**: June 15, 2022
-- **Context:** Bachelor's Degree Project
+- **Context**: Bachelor's Degree Project
 
 ## Overview
 Bingo simulator developed in Java for a first-year *Data Structures* course. All data structures are implemented from scratch, without relying on built-in collection classes or external packages, and are used to simulate complete bingo games for 2 to 4 players.
